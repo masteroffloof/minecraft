@@ -1,0 +1,27 @@
+body {
+    background:black;
+    color:white;
+    text-align: center;
+}   
+#container{
+    display:flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    flex-wrap:wrap
+}
+.box{
+    border: 3px rgb(12, 109, 235) solid;
+    width:500px;
+    margin:50px;
+}
+
+.box img{
+    opacity:0.5;
+}
+
+.box img:hover{
+    opacity:1;
+}
+
+
+
